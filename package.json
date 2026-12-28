@@ -11,7 +11,7 @@
     "url": "git+https://github.com/rwx-cloud/vscode-extension.git"
   },
   "engines": {
-    "vscode": "^1.74.0"
+    "vscode": "^1.91.0"
   },
   "extensionDependencies": [],
   "categories": [
@@ -88,17 +88,17 @@
     "install-local": "npm run bundle-parser && npm run compile && npm run package && code --install-extension rwx-vscode-extension-0.1.10.vsix --force"
   },
   "dependencies": {
-    "vscode-languageclient": "^8.1.0",
-    "vscode-languageserver": "^8.1.0",
+    "vscode-languageclient": "^12.0.0",
+    "vscode-languageserver": "^11.0.2",
     "vscode-languageserver-textdocument": "^1.0.8",
     "yaml": "^2.3.0"
   },
   "devDependencies": {
-    "@types/node": "18.x",
-    "@types/vscode": "^1.74.0",
-    "@vscode/test-electron": "^2.3.0",
+    "@types/node": "24.x",
+    "@types/vscode": "^1.91.0",
+    "@vscode/test-electron": "^4.0.0",
     "esbuild": "^0.28.1",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vsce": "^2.15.0"
   }
 }

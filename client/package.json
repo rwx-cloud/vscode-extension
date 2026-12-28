@@ -8,11 +8,11 @@
     "watch": "tsc -b -w"
   },
   "dependencies": {
-    "vscode-languageclient": "^8.1.0"
+    "vscode-languageclient": "^12.0.0"
   },
   "devDependencies": {
-    "@types/node": "18.x",
-    "@types/vscode": "^1.74.0",
-    "typescript": "^6.0.3"
+    "@types/node": "24.x",
+    "@types/vscode": "^1.91.0",
+    "typescript": "^7.1.2"
   }
 }
